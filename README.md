@@ -1,3 +1,3 @@
 # Vantex-Interactive
 
-https://sudo-bautista-johansson.github.io/Vantex-Interactive/
+https://vantex-interactives.github.io/Vantex-Interactive/
