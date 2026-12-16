@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vantex-interactive.netlify.app/sitemap.xml
