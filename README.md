@@ -1,3 +1,3 @@
 # Vantex-Interactive
 
-https://vantex-interactive.netlify.app/
+https://vantex-interactive.github.io
